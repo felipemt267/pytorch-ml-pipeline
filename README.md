@@ -173,7 +173,6 @@ Isso vai treinar o modelo com dados sintéticos, salvar o melhor checkpoint em
 
 ## Possíveis extensões
 
-Para deixar o portfólio ainda mais forte, você pode adicionar:
 - Integração com **Weights & Biases** ou **MLflow** para tracking de
   experimentos
 - **Validação cruzada (k-fold)** em vez de um único split treino/validação
